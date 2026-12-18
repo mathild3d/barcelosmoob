@@ -1,0 +1,141 @@
+/* =========================================================
+   CLEAN LIQUID GLASS THEME (DAY & NIGHT, NO HEAVY GRADIENTS)
+   ========================================================= */
+
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-bg-strong: rgba(255, 255, 255, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.12);
+  --well-bg: rgba(226, 232, 240, 0.6);
+  --well-shadow: inset 0 1.5px 3px rgba(15, 23, 42, 0.08);
+  --text-main: #0f172a;
+}
+
+.theme-dark {
+  --glass-bg: rgba(20, 24, 34, 0.74);
+  --glass-bg-strong: rgba(18, 22, 32, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --glass-shadow: 0 10px 28px -6px rgba(0, 0, 0, 0.5);
+  --well-bg: rgba(9, 12, 18, 0.6);
+  --well-shadow: inset 0 1.5px 4px rgba(0, 0, 0, 0.45);
+  --text-main: #f8fafc;
+}
+
+/* Zero-key dark mode map tiles using OpenStreetMap */
+.theme-dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(88%);
+}
+
+/* Clean, airy frosted glass */
+.liquid-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  color: var(--text-main);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.liquid-glass-strong {
+  background: var(--glass-bg-strong);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  color: var(--text-main);
+}
+
+/* Subtle recessed track */
+.skeuo-well {
+  background: var(--well-bg);
+  box-shadow: var(--well-shadow);
+}
+
+/* Flat-clean tactile pill (no heavy gloss) */
+.skeuo-pill {
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.12s ease, opacity 0.15s ease;
+}
+
+.skeuo-pill:active {
+  transform: scale(0.96);
+}
+
+/* Crisp solid colors (no gradients) */
+.candy-blue {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.candy-orange {
+  background-color: #f59e0b;
+  color: #ffffff;
+}
+
+.candy-emerald {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+/* Clean range slider */
+.skeuo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--well-bg);
+  box-shadow: var(--well-shadow);
+  outline: none;
+}
+
+.skeuo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+  cursor: pointer;
+}
+
+.skeuo-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+  cursor: pointer;
+}
+
+/* Visible thin scrollbar for horizontal route pills */
+.glass-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 116, 139, 0.45) transparent;
+}
+
+.glass-scroll::-webkit-scrollbar {
+  height: 5px;
+}
+
+.glass-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.glass-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 116, 139, 0.45);
+  border-radius: 999px;
+}
+
+.glass-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 116, 139, 0.7);
+}
